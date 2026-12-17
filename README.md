@@ -11,8 +11,10 @@ general, Cuidados mínimos, Maternidad y otros sectores).
 
 ## Estado del proyecto
 
-En desarrollo, por etapas verificables. Ver [Recorrido.md](Recorrido.md) para
-el detalle de cada etapa completada.
+En desarrollo, por etapas verificables. El detalle de cada etapa (incluyendo
+las pruebas realizadas) se documenta en `Recorrido.md`, una bitácora interna
+del equipo que **no se versiona** (ver `.gitignore`): si no la tenés
+localmente, pedila al resto del equipo.
 
 ## Tecnologías
 
@@ -32,7 +34,7 @@ Analytics/
 ├── .env.example        # Plantilla de variables de entorno
 ├── .gitignore
 ├── README.md
-├── Recorrido.md         # Bitácora de avance del proyecto
+├── Recorrido.md         # Bitácora de avance del proyecto (no versionada)
 ├── requirements.txt
 ├── manage.py
 ├── config/               # Configuración principal de Django (settings, urls, wsgi/asgi)
@@ -144,8 +146,8 @@ existe ningún script versionado que contenga contraseñas.
 
 ## Próximos pasos
 
-Ver [Recorrido.md](Recorrido.md) para el detalle de lo realizado en cada
-etapa. Etapas pendientes: configuración de PostgreSQL avanzada, autenticación,
-catálogo de sectores, registros diarios, indicadores, pases, historial/reportes,
-dashboard e integración con Power BI.
+El detalle de lo realizado en cada etapa (y las pruebas ejecutadas) está en
+`Recorrido.md` (bitácora interna, no versionada). Etapas pendientes:
+registros diarios, indicadores, pases, historial/reportes, dashboard e
+integración con Power BI.
 # Analytics

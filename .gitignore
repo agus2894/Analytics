@@ -28,3 +28,6 @@ __pycache__/
 *.sql
 *.dump
 *.backup
+
+# Bitácora interna de avance (solo uso interno del equipo, no se sube a GitHub)
+Recorrido.md
