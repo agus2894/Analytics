@@ -50,6 +50,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     # Apps propias del dominio hospitalario
     'sectores',
+    'registros',
 ]
 
 MIDDLEWARE = [
